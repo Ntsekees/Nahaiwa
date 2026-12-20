@@ -51,7 +51,7 @@ The other determinacies expresses a relationship between two properties: the dom
 
 For example:
 
-* **Aıyéwak tıwaqánwe.**
+* **Aıyéwak tıwaqánwe.**  
   `Aı= yéwak    t-  ıw- a-  -qánwe`  
   `ASR-√animal  NTR-DUQ-NTRᵢ-√human`  
   *Every human is an animal.*
@@ -60,9 +60,9 @@ Domain property: *“to be a human”, “λx. human(x)”*;
 Quantified property: *“to he an animal”, “λy. animal(y)”*.  
 *“Among the domain (being human), the quantified property (being animal) is universal.”*
 
-If a determinacy-marked nominal is marked with an Injective nasal clitic (see the [§ Anchoring](anchoring-slot.md) section), the scope of the determinacy is constrained to the covert clause underlying the nominal to which the Injective clitic anchors to (since, as was explained in the [§ Subordinators](subordinators.md) section, all Nahaıwa nouns are one-word relative clauses, which can be regarded as shorthands for full relative clause expressions).
+If a determinacy-marked nominal is marked with an Injective nasal clitic (see the [§ Anchoring](../anchoring-slot.md) section), the scope of the determinacy is constrained to the covert clause underlying the nominal to which the Injective clitic anchors to (since, as was explained in the [§ Subordinators](subordinators.md) section, all Nahaıwa nouns are one-word relative clauses, which can be regarded as shorthands for full relative clause expressions).
 
-* **Uθıƛaoqwáo keƛéonaʼ ncïyaltanθanayá.**
+* **Uθıƛaoqwáo keƛéonaʼ ncïyaltanθanayá.**  
   `Aı= θı-     ƛao-       -qwáo    k-  e-  -ƛéonaʼ`  
   `ASR-EXO:ERGᵢ-repeatedly-√utter  NTR-DATᵢ-√understand`  
   `n꞊  c-  ïy- a-   lta-       nθa-     na-  -yá`  
