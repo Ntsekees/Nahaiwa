@@ -15,7 +15,9 @@ Determinacy affixes are optional and occur in slot 2b.
 └────────────────────────────────────┴────────┘  
 ```  
 
-### The **Abstract Property** ⟪**-oy-**⟫ or ⟪**-ʼ-**⟫ is essentially a shorthand for unary template clauses; it is comparable to an infinitive.
+### The Abstract Property
+
+The **Abstract Property** ⟪**-oy-**⟫ or ⟪**-ʼ-**⟫ is essentially a shorthand for unary template clauses; it is comparable to an infinitive.
   
 * **Ikeyéwa koyınepákı.** / **Ikeyéwa kʼınepákı.**  
   `ı=      ke-  -yéwa       k-  oy-  ı-   ne-  -pákı`  
