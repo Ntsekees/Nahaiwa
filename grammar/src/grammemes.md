@@ -52,8 +52,8 @@
 | t / a                               | NTR      | Intransitive                            |
 | c / ı                               | ERG      | Ergative                                |
 | k / u                               | ACC      | Accusative                              |
-| p / e                               | DAT      | Dative Case                             |
-| č / eı                              | COD      | Codative Case                           |
+| p / e                               | DAT      | Dative                                  |
+| č / eı                              | COD      | Codative                                |
 | q / o                               | EXT⁓AFX  | Extensional, Affixal                    |
 | ŋ                                   | ENU      | Enumerative                             |
 
@@ -64,8 +64,8 @@
 | ƛʰ                                  | INS      | Instrumental                            |
 | s                                   | LOC⁓SPL  | Spatiotemporal Locative                 |
 | ł                                   | PRP      | Propositional                           |
-| š / ï                               | EV⁓EVT   | Eventive Case                           |
-| tʰ / eo                             | SIT      | Situative Case                          |
+| š / ï                               | EV⁓EVT   | Eventive                                |
+| tʰ / eo                             | SIT      | Situative                               |
 
 ### ROLES ➤ OTHER CASE-LIKE:
 |                FORM                 |  GLOSS   |                GRAMMEME                 |
