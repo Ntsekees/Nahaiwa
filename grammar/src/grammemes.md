@@ -124,9 +124,9 @@
 |-------------------------------------|----------|-----------------------------------------|
 | oy                                  | PROP     | Abstract property                       |
 | ew                                  | CUQ      | Collective universal quantifier         |
-| ıw                                  | ∀        | Distributive universal quantifier       |
-| uy                                  | ∃        | Existential quantifier                  |
-| ïy                                  | ∄        | Nonexistential quantifier               |
+| ıw                                  | ∀ / DUQ  | Distributive universal quantifier       |
+| uy                                  | ∃ / EXQ  | Existential quantifier                  |
+| ïy                                  | ∄ / NEQ  | Nonexistential quantifier               |
 | ey                                  | UQZ      | Unary quantifierizer                    |
 
 ### PARTICLES:
