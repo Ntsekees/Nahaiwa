@@ -3,7 +3,7 @@ morpheme	type	subtype	eng	tags	predilex_id
 ƛʼ•	ext	−+	[X] tries, attempts to have property [1].	action	dubanu{[X],[1]}
 rao	ext	0	the result or aftermath of [0] being the case is the case and is [EXT] ⸨resultative aspect⸩.	aspect	
 rƛao	ext	0	[0] is repetitively the case, at high frequency.	aspect	
-yao	ext	0	[0] is still the case.	aspect	tojiha{[0]}
+twaı	ext	0	[0] is still the case.	aspect	tojiha{[0]}
 ša	ext	0	[0] is ongoing, in the middle of taking place.	aspect	dumulo{[0]}
 šï	ext	0	[0] happens, completes, its inherent endpoint happens.	aspect	sadumo{[0]}
 ƛao	ext	0	[0] is repetitively the case.	aspect	
@@ -83,7 +83,6 @@ tw•y•	ext	−++	[X] is in relation [2] with an average number relatively to 
 tʰao	ext	0	[EXT] intentionally makes [0] be the case.		
 tʰ•	ext	−+	[X] has property [1] intentionally, voluntarily.		
 wa	ext	★	{{post-extension clausal anchor}}		
-yeo	ext	0	[0] is the case to the benefit of [EXT].		
 čw•(y•)	ext	−−++*	[X] is in relation [2] with a very small number relatively to the median among [EXT] (default: contextual).		
 čʰw•(y•)	ext	−−+*	[X] is in relation [2] with an increasingly small number.		
 č•(y•)	ext	−−++*	[X] is in relation [2] with a small number relatively to the median among [EXT] (default: contextual).		
@@ -98,6 +97,7 @@ yeo	ext	0	[0] is the case to the benefit of [EXT].
 ƛʼao	ext	0	[0] is true if [EXT] is true.		
 ƛʼea	ext	0	[0] would be true if [EXT] were true.		
 ʎao	ext	0	[0] seems to be the case to [EXT].		
+ʎeo	ext	0	[0] is the case to the benefit of [EXT].		
 ʎkea	ext	0	[EXT] is the proposition that is the answer to whether [0] is true.		
 ʎk•	ext	−+	[X] is the proposition that is the strongly exhaustive answer (listing all solutions as well as all non-solutions) to the question of what has property [1].		
 ʎč•	ext	−+	[X] is the proposition that is the mention-all answer (listing all the solutions but not the non-solutions) to the question of what has property [1].		
@@ -289,7 +289,7 @@ qánwe	root	1	[NTR] is a human, a human being.	lifeform animal vertebrate mammal
 yáʼı	root	1	[NTR] is a horse (Equus ferus caballus).	lifeform animal vertebrate mammal	qibawe
 yóʎkwa	root	1	[NTR] is a fox.	lifeform animal vertebrate mammal	
 ƛúrı	root	1	[NTR] is a domestic cat (Felis catus).	lifeform animal vertebrate mammal	fufuki
-ƛʼíwın	root	1	[NTR] is a mouse (kind of small rodent).	lifeform animal vertebrate mammal	mafawe
+ƛʼíwın	root	1	[NTR] is a true mouse (any rodent of Mus taxonomic genus).	lifeform animal vertebrate mammal	mafawe
 θı̋lïʼ	root	1	[NTR] is a snake.	lifeform animal vertebrate squamate snake	kisudo
 nƛé	root	1	[NTR] is a Viridiplantae, a plant in the broad sense (comprising land plant and green algae).	lifeform plant	dayilu
 ñóq	root	1	[NTR] is a potato.	lifeform plant	guluna
@@ -322,7 +322,7 @@ címa	root	2	[ERG] is an usual, ordinary instance of property [ACC].	mathematics
 pí	root	2	[ERG] has improper part [ACC], i.e. either a proper part or the whole of the former.	mereology basic	dibere
 kyá	root	3	[ERG] interprets quale [DAT] as inducing proposition [ACC].	mind	ziwuha
 łwáı	root	1	[NTR] flows.	motion	danake
-séʼ	root	1	[NTR] is a cloud.	natural_feature weather	noneyi
+séʼ	root	1	[NTR] is a cloud, a visible mass of water droplets in suspension in air.	natural_feature weather	noneyi
 kʼao	root	1	[NTR] is fire (possibly invisible).	natural_phenomenon	jaqare
 cál	root	2	[ERG] sees source of visual stimulus [ACC] (physical entity).	perception	zapiyo
 cáo	root	2	[ERG] sees view [ACC] (visual quale).	perception	liwate
