@@ -60,7 +60,7 @@ IC ≝ Internal/inner case
 ├──────────────┼────┼─────┼──────────────┤
 │ Tetravalent: │ c  │ ı   │ Ergative     │
 │              │ p  │ e   │ Dative       │
-│              │ čʰ │ eı  │ Codative     │
+│              │ č  │ eı  │ Codative     │
 │              │ k  │ u   │ Accusative   │
 └──────────────┴────┴─────┴──────────────┘
 ```  
