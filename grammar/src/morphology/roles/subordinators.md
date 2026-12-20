@@ -62,11 +62,11 @@ However, unlike simple nouns, nominal relative clauses allow a greater complexit
 
 Like simple nouns, the consonantal Outer Case or Role of relative clauses shows the role it plays as a whole within the outside clause:
 
-* **Oθınepá kaıraoncʰetupá caqaséwa.**  
+* **Oθınepá kaıraoθetupá caqaséwa.**  
   `o=      θı-     ne-   pá`  
   `ASR;RPT=EXO:ERG-1:DAT-say`  
-  `k-  aı= rao-sce-        tu-     pá`  
-  `ACC-REL=RET-ERG_PRO:DAT-RSM:ACC-say`  
+  `k-  aı= rao-θe-     tu-     pá`  
+  `ACC-REL=RET-EXO:DAT-RSM:ACC-say`  
   `c-  a-   qa-                      séwa`  
   `ERG-NTRᵢ-named_after_property:NTR-flower`  
   *(I heard that) they said to me the same thing as Sewa (Flower) had said to them.*
