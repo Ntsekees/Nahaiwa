@@ -39,7 +39,7 @@ jobs:
         if: steps.cache-rust.outputs.cache-hit != 'true'
         uses: actions-rs/install@v0.1
         with:
-          crate: mdbook-regex-replacer
+          crate: mdbook-replace
           version: latest
           use-tool-cache: true
 
